@@ -1,1 +1,1 @@
-Welcome to the count wiki!
+![](https://github.com/moffenzeefmodular/count/blob/master/COUNT%20BOX%20STICKER.png)
