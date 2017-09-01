@@ -1,1 +1,1 @@
-a
+Click [here](https://github.com/moffenzeefmodular/count/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-C%C3%98UNT) før the next step.
