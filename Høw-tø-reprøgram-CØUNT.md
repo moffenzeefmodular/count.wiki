@@ -1,1 +1,1 @@
-a
+Click [here](https://github.com/moffenzeefmodular/count/wiki) tø gø høme.
