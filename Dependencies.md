@@ -1,1 +1,1 @@
-a
+Click [here](https://github.com/moffenzeefmodular/count/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer) før the next step.
