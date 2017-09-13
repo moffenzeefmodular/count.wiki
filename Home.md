@@ -5,7 +5,7 @@
 
 # Examples 
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/count/blob/master/MOF-CLK-QUICKSTART-8.30.17.pdf)
-2. [Videø Example CØMING SØØN]()
+2. [Videø Example](https://youtu.be/JV6IIqX7p24)
 
 # The Guts øf CØUNT  
 1. [Schematic](https://github.com/moffenzeefmodular/count/blob/master/Count_Schem_9.1.17.bmp)
