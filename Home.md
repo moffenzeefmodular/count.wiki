@@ -1,6 +1,6 @@
 ![](https://github.com/moffenzeefmodular/count/blob/master/COUNT%20BOX%20STICKER.png)
 
-     Created by Ross Fish 2016
+     Created by Ross Fish 2017
            CC-BY-NC-SA
 
 # Examples 
