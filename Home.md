@@ -9,7 +9,7 @@
 
 # The Guts øf CØUNT  
 1. [Schematic](https://github.com/moffenzeefmodular/count/blob/master/Count_Schem_9.1.17.bmp)
-2. [Søurce Cøde](https://github.com/moffenzeefmodular/count/blob/master/MOF-CLK-CODE-v0.2-4.3.17.ino)
+2. [Søurce Cøde](https://github.com/moffenzeefmodular/count/blob/master/MOF-CLK-CODE-v0.2-10.29.17.ino)
 3. [Frønt Panel](https://github.com/moffenzeefmodular/count/blob/master/MOF-CLK-FRONTPANEL-4.24.17.ai)
  
 # Flashing Firmware tø CØUNT 
