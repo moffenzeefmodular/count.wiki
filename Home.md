@@ -14,7 +14,7 @@
  
 # Flashing Firmware tø CØUNT 
 1. [Dependencies](https://github.com/moffenzeefmodular/count/wiki/Dependencies)
-2. [Cønnecting Tiny AVR prøgrammer CØMING SØØN](https://github.com/moffenzeefmodular/count/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer)
+2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/count/wiki/C%C3%B8nnecting-Tiny-AVR-pr%C3%B8grammer)
 3. [Høw tø reprøgram CØUNT](https://github.com/moffenzeefmodular/count/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-C%C3%98UNT)
 
 # Issues
